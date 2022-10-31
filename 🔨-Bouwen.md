@@ -41,9 +41,41 @@ In SvelteKit is elke pagina een Svelte component. Svelte components kun je herke
 Om te starten overschrijven we de inhoud van `~/src/routes/+page.svelte` (homepage).
 
 ## [#5](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/5) Make a SvetleKit - Primsic.io connection
+We gaan gebruik maken van twee packages om te werken met Prismic in Svelte.
+- `@prismicio/client` is voor het fetching van content uit de API
+```css
+npm install -D @prismicio/client @prismicio/helpers
+```
+
+### prismicClient.js
+
+Maak vervolgens een nieuwe directory in `/src`, in `/vendors` genaamd `/lib`. Daarin maak je een nieuwe file genaamd `prismicClient.js`, en plak deze code:
+
+`~/src/lib/vendors/prismicClient.js`
+
+```jsx
+import * as prismic from '@prismicio/client'
+
+// Update your repository name here
+const repositoryName = ''
+
+const createClient = (params) => {
+  const client = prismic.createClient(repositoryName, params)
+
+  return client
+}
+
+export default createClient
+```
+
+Het `prismicClient.js` file zorgt er voor dat je instellingen kunt meegeven voor je Prismic API connection.
+
 ## [#6](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/6) Fetch Prismic.io data
+
 ## [#7](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/7) Style website in CSS
+
 ## [#8](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/8) Render Prismic.io data in SvelteKit
+
 
 
 [⚙️ Intergreren](https://github.com/M4TThys123/SPRINT-13-Profile-Card/wiki/%E2%9A%99%EF%B8%8F-Integreren)
