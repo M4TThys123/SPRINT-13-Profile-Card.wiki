@@ -6,7 +6,7 @@ Ik heb een single custom type aan gemaakt in ```Prismic.io```
 Hier ze je placeholders van de data die ik ga invoeren.
 
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%232.1.png)
-
+Het maken van deze opzet eigenlijk vrij eenvoudig, echter heb ik er wel 3x over gedaan voordat ik wist welke data types ik nodig had.
 
 
 ## [#3](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/3) Create a document in Prismic.io
