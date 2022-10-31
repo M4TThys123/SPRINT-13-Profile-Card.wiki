@@ -1,10 +1,11 @@
 # Afhandelen van [Issues](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues)
 ## [#2](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/2) Create a custom type in Primsic.io
+Ik heb een single custom type aan gemaakt in ```Prismic.io```
+
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%232.png)
-Op deze schets zie je de eerste versie van mijn Visitekaartje. Ik heb ervoor gekozen om te gaan voor een ontwerp dat lijkt op een speel kaart. Daarnaast wil ik het laten lijken op een NFT image, het doel is een poppetje in spiegelbeeld onder elkaar neer te zetten. Ik heb voor deze ontwerpbeslissing inspiratie genomen op de [Crypte Website](https://crypto.com/).
+Hier ze je placeholders van de data die ik ga invoeren.
 
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%232.1.png)
-Op deze schets zie je de eerste versie van mijn Visitekaartje. Ik heb ervoor gekozen om te gaan voor een ontwerp dat lijkt op een speel kaart. Daarnaast wil ik het laten lijken op een NFT image, het doel is een poppetje in spiegelbeeld onder elkaar neer te zetten. Ik heb voor deze ontwerpbeslissing inspiratie genomen op de [Crypte Website](https://crypto.com/).
 
 
 
