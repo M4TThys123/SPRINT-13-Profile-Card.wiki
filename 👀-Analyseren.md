@@ -1,4 +1,4 @@
-In de anlysefase heb ik grip op de taak door het maken van een todo lijst in de issues maken. Het is de bedoeling dat ik een redesign maak van mijn visitekaartje op basis van een headless CMS en een framework. Ik ga dat doen met Svelte en Prismic.io.
+In de anlysefase heb ik grip op de taak door het maken van een todo lijst in de issues maken. Het is de bedoeling dat ik een redesign maak van mijn visitekaartje op basis van een headless CMS en een framework. Ik ga dat doen met ```Svelte``` en ```Prismic.io```.
 
 # Feature list
 * [#1](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/1) Sketch a design
