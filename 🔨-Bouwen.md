@@ -122,10 +122,50 @@ Nu gaan de raw API response ophalen d.m.v. `stringify` om te kijken of de api go
 Op deze img zie je dat ik data gefetcht heb uit de prismic API.
 
 ## [#7](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/7) Style website in CSS
-
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%237.png)
+Op deze afbeelding zie je dat ik klaar ben met mijn CSS styling. Ik mis alleen nog de Images en API data.
 
 ## [#8](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/8) Render Prismic.io data in SvelteKit
+```html
+<script>
+	// import * as prismicH from "@prismicio/helpers"
+	export let data
+	const pris = data.documents[0].data
+
+	console.log(pris)
+
+</script>
+
+<main class="background-image">
+	<section class="section-img">   
+        <div class="card-wrapper">
+            <div class="card-header">
+                <span id="type"></span>
+                <a href="">                <h1 id="nickname">{pris.name}</h1>
+                </a>
+            </div>
+            <div class="card-discription flex">
+                <div>
+                    <div class="discription">Typing Speed</div>
+                    <span>{pris.typing_speed}</span>
+                </div>
+                <span class="devider">|</span>
+                <div>
+                    <div class="discription">Warzone K/D</div>
+                    <span>{pris.kd}</span>
+                </div>
+            </div>
+            <div class="card-footer flex">
+                <div class="info flex">
+                    <img src="https://avatars.githubusercontent.com/u/70703948?v=4" alt="" id="avatarIMG">
+                    <h2 id="naam">{pris.name1}</h2>
+                </div>
+                    <i class='bx bxl-github github'></i>
+            </div>
+        </div>
+    </section>
+</main>
+```
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%238.png)
 
 
