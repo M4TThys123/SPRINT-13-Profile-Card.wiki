@@ -12,6 +12,6 @@ Op deze schets zie De informatie die ik wil laten zien op mijn visite kaartje. I
 ![schets](https://github.com/M4TThys123/SPRINT-7-Visitekaartje-V2/blob/main/assets/afb/s1.png)
 Op deze schets de eerste 3 iteraties van mijn XD prototype. Op het eerste kaartje zie je de eerste versie, wite achtergrond met een groene M plus een diamand logo. Op de tweede kaart heb ik een gradient met oranje en groen gemaakt. Op de laaste kaart zie je een design van mijn informatie.
 
-![schets](https://github.com/M4TThys123/SPRINT-7-Visitekaartje-V2/blob/main/assets/afb/s2.png)
-Op deze afbeelding zie je de eind versie van mijn Visitekaartje. Ik heb ervoor gekozen om te blijven bij een witte achtergrond. Daarnaast heb ik het logo aangepast.
+![schets](https://github.com/M4TThys123/SPRINT-7-Visitekaartje-V2/blob/main/assets/afb/s2.png)<br>
+Op deze afbeelding zie je de eind versie van mijn Visitekaartje. Ik heb ervoor gekozen om te blijven bij een witte achtergrond. Daarnaast heb ik het logo aangepast. <br> <br>
 [🔨 Bouwen](https://github.com/M4TThys123/SPRINT-13-Profile-Card/wiki/%F0%9F%94%A8-Bouwen)
