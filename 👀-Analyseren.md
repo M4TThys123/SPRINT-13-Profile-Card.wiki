@@ -12,4 +12,22 @@ In de anlysefase heb ik grip op de taak door het maken van een todo lijst in de 
 * [#9](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/9) Wrap up project
 * [#10](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/10) Do a performance test
 
+# Coding conventies
+### GIT
+* Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/). 
+* Bij het het oplossen van een issue deze verwijzen in de commit message.
+
+### HTML
+* Semantische HTML opstelling.
+* Geen lege ALT Tags.
+* Gebruik maken van Blocks, Elements and Modifiers (BEM)
+
+### CSS
+* Geen @imports gebruiken voor het inladen van fonts.
+
+### JS
+* Gebruik const als er een variable is die niet wordt veranderd.
+* Gebruik alleen let waar nodig.
+
+
 [🎨 Ontwerpen](https://github.com/M4TThys123/SPRINT-13-Profile-Card/wiki/%F0%9F%8E%A8-Ontwerpen)
