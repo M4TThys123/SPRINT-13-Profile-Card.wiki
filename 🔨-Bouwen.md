@@ -68,9 +68,38 @@ const createClient = (params) => {
 export default createClient
 ```
 
+
+
 Het `prismicClient.js` file zorgt er voor dat je instellingen kunt meegeven voor je Prismic API connection.
 
 ## [#6](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/6) Fetch Prismic.io data
+### +page.js
+
+Nu gaan we een endpoint maken om content te fetchen van de repo. Maak het bestand `+page.js`, en plak deze code:
+
+`~/src/routes/+page.js`
+
+```jsx
+import createClient from '$lib/prismicio'
+
+export async function get({ fetch }) {
+  const client = createClient({ fetch })
+  const document = await client.getByUID('page', 'homepage')
+
+  if (document)
+    return {
+      body: {
+        document,
+      },
+    }
+
+  return {
+    status: 404,
+  }
+}
+```
+
+Deze endpoint heet +`Page.js`. Deze queriet de API voor een homepage component. Als het een document vind, geeft het deze terug. Anders geeft het een error.
 
 ## [#7](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/7) Style website in CSS
 
