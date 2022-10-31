@@ -19,6 +19,23 @@ Hier zie je dat ik de placeholder heb gevult met de data. Deze heb ik vervolgens
 Hier zie je de data die de ```API``` terug geeft.
 
 ## [#4](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/4) Create a Sveltekit app
+### **Setup in de terminal**
+```jsx
+npm create svelte@latest my-app
+```
+
+### Selecteer de map en installeer  de dependencies
+```css
+npm install
+```
+
+### Run de app in dev mode
+```css
+npm run dev
+```
+
+Nu kun je de app openen in je browser [http://localhost:5173/](http://localhost:5173/)
+
 ## [#5](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/5) Make a SvetleKit - Primsic.io connection
 ## [#6](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/6) Fetch Prismic.io data
 ## [#7](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/7) Style website in CSS
