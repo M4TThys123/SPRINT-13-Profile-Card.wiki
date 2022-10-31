@@ -101,10 +101,32 @@ export async function get({ fetch }) {
 
 Deze endpoint heet +`Page.js`. Deze queriet de API voor een homepage component. Als het een document vind, geeft het deze terug. Anders geeft het een error.
 
+### +page.svelte
+
+Nu gaan de raw API response ophalen d.m.v. `stringify` om te kijken of de api goed verbonden is. Dot gaan we doen in  `+page.svelte`
+
+```html
+<script>
+  export let data;
+</script>
+
+<main>
+  <div class="container">
+    <h1>Homepage</h1>
+    <pre>{JSON.stringify(data.documents, null, 2)}</pre>
+  </div>
+</main>
+```
+
+![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%236.png)
+Op deze img zie je dat ik data gefetcht heb uit de prismic API.
+
 ## [#7](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/7) Style website in CSS
 
-## [#8](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/8) Render Prismic.io data in SvelteKit
+![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%237.png)
 
+## [#8](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/8) Render Prismic.io data in SvelteKit
+![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%238.png)
 
 
 [⚙️ Intergreren](https://github.com/M4TThys123/SPRINT-13-Profile-Card/wiki/%E2%9A%99%EF%B8%8F-Integreren)
