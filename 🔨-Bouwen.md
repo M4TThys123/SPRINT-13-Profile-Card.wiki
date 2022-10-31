@@ -1,4 +1,4 @@
-# Afhandelen van [https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues](Issues)
+# Afhandelen van [Issues](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues)
 ### [#2](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/2) Create a custom type in Primsic.io
 ### [#3](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/3) Create a document in Prismic.io
 ### [#4](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/4) Create a Sveltekit app
