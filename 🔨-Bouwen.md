@@ -20,7 +20,7 @@ Hier zie je de data die de ```API``` terug geeft.
 
 ## [#4](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/4) Create a Sveltekit app
 ### **Setup in de terminal**
-```jsx
+```css
 npm create svelte@latest my-app
 ```
 
@@ -33,8 +33,12 @@ npm install
 ```css
 npm run dev
 ```
-
 Nu kun je de app openen in je browser [http://localhost:5173/](http://localhost:5173/)
+### Make a new homepage
+
+In SvelteKit is elke pagina een Svelte component. Svelte components kun je herkennen aan de `.svelte` extension. Pages zetten we in `~/src/routes`, en elk component in deze map is een pagina in je app.
+
+Om te starten overschrijven we de inhoud van `~/src/routes/+page.svelte` (homepage).
 
 ## [#5](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/5) Make a SvetleKit - Primsic.io connection
 ## [#6](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/6) Fetch Prismic.io data
