@@ -1,3 +1,10 @@
+### [#2](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/2) Create a custom type in Primsic.io
+### [#3](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/3) Create a document in Prismic.io
+### [#4](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/4) Create a Sveltekit app
+### [#5](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/5) Make a SvetleKit - Primsic.io connection
+### [#6](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/6) Fetch Prismic.io data
+### [#7](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/7) Style website in CSS
+### [#8](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/8) Render Prismic.io data in SvelteKit
 
 
 [⚙️ Intergreren](https://github.com/M4TThys123/SPRINT-13-Profile-Card/wiki/%E2%9A%99%EF%B8%8F-Integreren)
