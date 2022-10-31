@@ -16,7 +16,7 @@ Vervolgens ben ik het ```document``` gaan invullen met mijn data.
 Hier zie je dat ik de placeholder heb gevult met de data. Deze heb ik vervolgens gepubliceert op ```Prismic.io``` en dan is deze klaar om te fetchen via ```Svelte```
 
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%233.1.png)
-Hier zie je de data die de ```API``` terug geeft.
+Hier zie je de data die de ```API``` terug geeft. [API link](https://m4-svelte-tutorial.prismic.io/api/v2/documents/search?ref=Y1_4chQAACUAjAwR&src=apibrowser)
 
 ## [#4](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/4) Create a Sveltekit app
 ### **Setup in de terminal**
