@@ -11,8 +11,12 @@ Het maken van deze opzet eigenlijk vrij eenvoudig, echter heb ik er wel 3x over 
 
 ## [#3](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/3) Create a document in Prismic.io
 Vervolgens ben ik het ```document``` gaan invullen met mijn data.
+
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%233.png)
+Hier zie je dat ik de placeholder heb gevult met de data. Deze heb ik vervolgens gepubliceert op ```Prismic.io``` en dan is deze klaar om te fetchen via ```Svelte```
+
 ![](https://github.com/M4TThys123/SPRINT-13-Profile-Card/blob/main/src/afb/docs/%233.1.png)
+Hier zie je de data die de ```API``` terug geeft.
 
 ## [#4](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/4) Create a Sveltekit app
 ## [#5](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/5) Make a SvetleKit - Primsic.io connection
