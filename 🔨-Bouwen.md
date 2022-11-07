@@ -1,4 +1,4 @@
-# Afhandelen van [🛑 Issues](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues)
+# Afhandelen van [Issues 🛑](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues)
 ## [#2](https://github.com/M4TThys123/SPRINT-13-Profile-Card/issues/2) Create a custom type in Primsic.io
 Ik heb een single custom type aan gemaakt in ```Prismic.io```
 
